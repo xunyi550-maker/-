@@ -1,0 +1,105 @@
+/* Shared page layout */
+* { box-sizing: border-box; }
+body { margin: 0; background: #0d182b; }
+p, h1 { margin: 0; }
+main { display: grid; justify-items: center; }
+.artboard {
+  width: 1440px;
+  height: 900px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: #172945;
+}
+.artboard[hidden] { display: none; }
+.navigation {
+  display: flex;
+  position: absolute;
+  z-index: 2;
+  top: 97px;
+  right: 80px;
+  width: 516px;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(255, 255, 255, .8);
+  font: 20px "Inria Serif", Georgia, serif;
+}
+.navigation a { color: inherit; text-decoration: none; padding-bottom: 4px; }
+.navigation a[aria-current], .navigation a:hover { border-bottom: 1px solid currentColor; }
+.navigation a:focus-visible { outline: 2px solid white; outline-offset: 5px; }
+.navigation span { opacity: .55; }
+.home-title {
+  position: absolute;
+  top: 235px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font: 800 224px/1.12 Arial, sans-serif;
+  letter-spacing: -13px;
+  color: #d1dbed;
+  background: linear-gradient(#eff5ff 22%, #b8c9e4 57%, #e1e8fa 73%, #8b9fc5 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(4px 5px 0 #a8b8d5) drop-shadow(5px 9px 0 #4f6388);
+}
+.home-title::selection { -webkit-text-fill-color: white; background: #37537b; }
+.panel { position: absolute; inset: 0; background: rgb(130 151 193 / 25%); }
+.panel-rounded { border-radius: 10px; }
+.divider { width: 100%; height: 1px; background: rgb(255 255 255 / 50%); }
+
+/* Figma layer sizes, placements and typography */
+.layer-5-1 { background: #fff; position: relative; width: 100%; height: 100%; }
+.layer-5-2 { position: absolute; height: 941px; left: -232px; top: -5px; width: 1672px; }
+.layer-5-3 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; width: 100%; height: 100%; }
+.layer-5-4 { translate: -50% 0; overflow-wrap: anywhere; position: absolute; font-family: "Inria Serif", Georgia, serif; font-weight: 400; height: 60px; line-height: normal; left: 764px; font-style: normal; font-size: 16px; text-align: center; color: #fff; top: 548px; width: 704px; }
+.layer-6-5 { position: absolute; height: 941px; left: -150px; top: -41px; width: 1672px; }
+.layer-6-6 { position: absolute; height: 181px; left: 1154px; border-radius: 12px; top: 510px; width: 193px; }
+.layer-6-7 { position: absolute; inset: 0; max-width: none; object-position: bottom; pointer-events: none; border-radius: 12px; width: 100%; height: 100%; }
+.layer-6-8 { position: absolute; height: 124px; left: 92px; top: 229px; width: 479px; }
+.layer-6-9 { position: absolute; height: 123px; left: 92px; top: 565px; width: 479px; }
+.layer-6-10 { position: absolute; height: 145px; left: 92px; top: 386px; width: 479px; }
+.layer-6-11 { overflow-wrap: anywhere; position: absolute; font-family: "Inria Serif", Georgia, serif; font-weight: 400; height: 548px; line-height: 0; left: 117px; font-style: normal; font-size: 15px; color: #fff; top: 245px; width: 438px; white-space: pre-wrap; }
+.layer-6-12 { line-height: 30px; margin-bottom: 0; }
+.layer-6-13 { line-height: 30px; }
+.layer-6-14 { position: absolute; border-width: 1px; border-color: #000; border-style: solid; height: 190px; left: 707px; border-radius: 12px; top: 239px; width: 200px; }
+.layer-6-15 { position: absolute; inset: 0; overflow: hidden; pointer-events: none; border-radius: 12px; }
+.layer-6-16 { position: absolute; height: 103.46%; left: -0.09%; max-width: none; top: -1.73%; width: 100.18%; }
+.layer-6-17 { position: absolute; height: 189px; left: 707px; border-radius: 12px; top: 510px; width: 198px; }
+.layer-6-18 { position: absolute; height: 187px; left: 934px; border-radius: 12px; top: 241px; width: 200px; }
+.layer-6-19 { position: absolute; height: 188px; left: 932px; border-radius: 12px; top: 510px; width: 201px; }
+.layer-6-20 { position: absolute; display: flex; height: 269px; align-items: center; justify-content: center; left: 639px; top: 335px; width: 0; }
+.layer-6-21 { flex: none; rotate: 90deg; }
+.layer-6-22 { height: 0; position: relative; width: 269px; }
+.layer-6-23 { position: absolute; inset: -1px 0 0 0; }
+.layer-6-24 { position: absolute; height: 186px; left: 1155px; border-radius: 12px; top: 241px; width: 197px; }
+.layer-6-25 { position: absolute; inset: 0; max-width: none; object-fit: cover; pointer-events: none; border-radius: 12px; width: 100%; height: 100%; }
+.layer-6-26 { overflow-wrap: anywhere; position: absolute; font-family: "Josefin Sans", Arial, sans-serif; font-weight: 400; font-weight: 400; line-height: 30px; left: 780px; font-size: 15px; color: rgba(255,255,255,0.8); top: 207px; white-space: nowrap; }
+.layer-6-27 { overflow-wrap: anywhere; position: absolute; font-family: "Josefin Sans", Arial, sans-serif; font-weight: 400; font-weight: 400; line-height: 30px; left: 967px; font-size: 15px; color: rgba(255,255,255,0.8); top: 211px; white-space: nowrap; }
+.layer-6-28 { translate: -50% 0; overflow-wrap: anywhere; position: absolute; font-family: "Josefin Sans", Arial, sans-serif; font-weight: 400; font-weight: 400; line-height: 30px; left: 1248px; font-size: 15px; color: rgba(255,255,255,0.8); text-align: center; top: 211px; white-space: nowrap; }
+.layer-6-29 { overflow-wrap: anywhere; position: absolute; font-family: "Josefin Sans", Arial, sans-serif; font-weight: 400; font-weight: 400; line-height: 30px; left: 769px; font-size: 15px; color: rgba(255,255,255,0.8); top: 476px; white-space: nowrap; }
+.layer-6-30 { overflow-wrap: anywhere; position: absolute; font-family: "Josefin Sans", Arial, sans-serif; font-weight: 400; font-weight: 400; line-height: 30px; left: 1008px; font-size: 15px; color: rgba(255,255,255,0.8); top: 472px; white-space: nowrap; }
+.layer-6-31 { overflow-wrap: anywhere; position: absolute; font-family: "Josefin Sans", Arial, sans-serif; font-weight: 400; font-weight: 400; line-height: 30px; left: 1214px; font-size: 15px; color: rgba(255,255,255,0.8); top: 476px; white-space: nowrap; }
+.layer-6-32 { position: absolute; background: #000; height: 77px; left: 1207px; top: 688px; width: 1440px; }
+.layer-7-33 { position: absolute; height: 959px; left: -172px; top: -37px; width: 1704px; }
+.layer-7-34 { position: absolute; height: 509px; left: 973px; top: 208px; width: 352px; }
+.layer-7-35 { position: absolute; height: 509px; left: 541px; top: 208px; width: 352px; }
+.layer-7-36 { overflow-wrap: anywhere; position: absolute; font-family: "Inria Sans", Arial, sans-serif; font-weight: 400; height: 552px; line-height: 0; left: 154px; font-style: normal; font-size: 0px; color: #fff; top: 224px; width: 261px; white-space: pre-wrap; }
+.layer-7-37 { font-family: "Inria Serif", Georgia, serif; font-weight: 700; line-height: 30px; margin-bottom: 0; font-size: 16px; }
+.layer-7-38 { line-height: 30px; margin-bottom: 0; font-size: 16px; }
+.layer-7-39 { font-family: "Inria Serif", Georgia, serif; font-weight: 400; line-height: 22px; margin-bottom: 0; font-size: 12px; }
+.layer-7-40 { line-height: 30px; margin-bottom: 0; font-size: 12px; }
+.layer-7-41 { font-family: "Inria Serif", Georgia, serif; font-weight: 400; line-height: 22px; font-size: 12px; }
+.layer-7-42 { overflow-wrap: anywhere; position: absolute; font-family: "Inria Sans", Arial, sans-serif; font-weight: 700; height: 552px; line-height: 0; left: 586px; font-style: normal; font-size: 0px; color: #fff; top: 229px; width: 261px; white-space: pre-wrap; }
+.layer-7-43 { overflow-wrap: anywhere; position: absolute; font-family: "Inria Sans", Arial, sans-serif; font-weight: 700; height: 552px; line-height: 0; left: 1026px; font-style: normal; font-size: 0px; color: #fff; top: 229px; width: 264px; white-space: pre-wrap; }
+.layer-7-44 { position: absolute; display: flex; height: 269px; align-items: center; justify-content: center; left: 497px; top: 316px; width: 0; }
+.layer-7-45 { position: absolute; display: flex; height: 269px; align-items: center; justify-content: center; left: 937px; top: 296px; width: 0; }
+.layer-7-46 { position: absolute; height: 132px; left: 598px; top: 550px; width: 238px; }
+.layer-7-47 { position: absolute; height: 509px; left: 109px; top: 208px; width: 352px; }
+.layer-7-48 { position: absolute; left: 634px; width: 100px; height: 100px; top: 627px; }
+.layer-7-49 { position: absolute; height: 132px; left: 1026px; top: 550px; width: 238px; }
+.layer-7-50 { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.layer-7-51 { position: absolute; height: 100.12%; left: -11.34%; max-width: none; top: -0.06%; width: 125.21%; }
+.layer-7-52 { position: absolute; height: 133px; left: 164px; top: 558px; width: 240px; }
+.layer-7-53 { position: absolute; height: 128.57%; left: -8.46%; max-width: none; top: -18.8%; width: 108.59%; }
+.layer-9-54 { translate: -100% 0; overflow-wrap: anywhere; position: absolute; font-family: "Inria Serif", Georgia, serif; font-weight: 400; height: 39px; line-height: normal; left: 1042px; font-style: normal; opacity: .8; font-size: 64px; text-align: right; color: #fff; top: 404px; width: 752px; }
